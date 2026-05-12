@@ -61,3 +61,6 @@ while True:
             print(f"################# Balance: {balance} ###############")  
         case 4:
             break  
+
+
+print("Thank you for using our services :)")
