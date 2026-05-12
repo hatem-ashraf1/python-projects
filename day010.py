@@ -63,3 +63,9 @@ sub = input("enter a substring: ")
 newSub = input("enter a new substring: ")
 
 # Write the rest of the code Here .......
+
+
+
+
+x = 13 
+print(x ** 3)
