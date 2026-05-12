@@ -37,3 +37,17 @@ def bonus(person):
         return person["salary"] +500
 
 print(bonus(person))
+
+
+
+
+
+
+
+
+
+
+
+
+
+print(person)
